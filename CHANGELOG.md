@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.11 — 2026-12-14
+
+- Refresh termcolor-terminal to v0.3.10 and argus to v0.5.9.
+
 ## 0.8.10 — 2026-11-20
 
 - Support Lean v4.36.0.
